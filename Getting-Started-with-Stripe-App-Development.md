@@ -130,7 +130,7 @@ const App = ({ userContext, environment }: TailorExtensionContextValue) => {
 
 This should give us a UI like the following:
 
-![image of the UI with a textbox and a list of content](screenshot-1.png)
+![image of the UI with a textbox and a list of content](https://github.com/stripe/stripe-apps/blob/1154de2aa5ddf82b01256cb40cba682e829a2381/screenshot-1.png)
 
 A quick step from here is to use JSX templating to iterate over the data as an
 array. This will get us closer to what real functionality will look like:
