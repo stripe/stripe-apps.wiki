@@ -5,7 +5,7 @@
 
 ### What is product quality review?
 
-All Stripe Apps developed during the private beta are **required** to go through Product Quality Review (PQR) — a review conducted by members of the Stripe product and design teams that assess the product and design direction of your app against this [rubric](https://github.com/stripe/stripe-apps/wiki/Quality-Review-Rubric).** You must go through the review by April 11.**
+All Stripe Apps developed during the private beta are **required** to go through Product Quality Review (PQR) — a review conducted by members of the Stripe product and design teams that assess the product and design direction of your app against this [rubric](https://github.com/stripe/stripe-apps/wiki/Quality-Review-Rubric). **You must go through the review by April 11.**
 
 ### What should I expect out of the review?
 
