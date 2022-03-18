@@ -43,7 +43,7 @@ It should be clear which Stripe Dashboard page each App Drawer screen appears ov
 
 We also recommend checking the design portion of the [rubric](https://github.com/stripe/stripe-apps/wiki/Quality-Review-Rubric) to make sure you’ve accounted for each of the gated items.
 
-Example of a passed design submission coming soon.
+_Example of a passed design submission coming soon._
 
 ### Resources
 - [UI Toolkit Design Guidelines](https://stripe.com/docs/stripe-apps/ui-toolkit/overview)
