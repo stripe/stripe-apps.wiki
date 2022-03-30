@@ -43,14 +43,15 @@ It should be clear which Stripe Dashboard page each App Drawer screen appears ov
 
 We also recommend checking the design portion of the [rubric](https://github.com/stripe/stripe-apps/wiki/Quality-Review-Rubric) to make sure you’ve accounted for each of the gated items.
 
-_Example of a passed design submission coming soon._
+We have an sample app in an example [Figma](https://drive.google.com/file/d/13gZVjJPLWpEiNHWIQCznFKpe_q-qjAH2/view?usp=sharing) and [video](https://drive.google.com/file/d/1xq6DBZKnwILiHl8cXvQc7kml9hV5Ilex/view?usp=sharing) outlining what flows we're looking for, for PQR, as well as a [video](https://drive.google.com/file/d/1png7KVnEMb_90VNRcNy2EfOxmVsENtLc/view?usp=sharing) about how to use the Figma library.
 
 ### Resources
 - [UI Toolkit Design Guidelines](https://stripe.com/docs/stripe-apps/ui-toolkit/overview)
 - [UI Component Guidelines](https://stripe.com/docs/stripe-apps/ui-toolkit/components)
 - [Product Quality Review Rubric](https://github.com/stripe/stripe-apps/wiki/Quality-Review-Rubric)
 - [UI Toolkit Figma Library](https://github.com/stripe/stripe-apps/blob/master/stripe%E2%80%93apps-design-library.fig)
-- _Example prototype coming soon_
+- [Example prototype](https://github.com/stripe/stripe-apps/tree/master/examples)
+- [Video](https://drive.google.com/file/d/1png7KVnEMb_90VNRcNy2EfOxmVsENtLc/view?usp=sharing) outlining what we're looking for, for PQR Design (just click the button to request access)
 
 If you are still need help after looking through the resources above, please reach out in the Discord channel.
 
