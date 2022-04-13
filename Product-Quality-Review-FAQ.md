@@ -50,7 +50,7 @@ We have an sample app in an example [Figma](https://drive.google.com/file/d/13gZ
 - [UI Component Guidelines](https://stripe.com/docs/stripe-apps/ui-toolkit/components)
 - [Product Quality Review Rubric](https://github.com/stripe/stripe-apps/wiki/Quality-Review-Rubric)
 - [UI Toolkit Figma Library](https://github.com/stripe/stripe-apps/blob/master/stripe%E2%80%93apps-design-library.fig)
-- [Example prototype](https://github.com/stripe/stripe-apps/tree/master/examples) (will need to request access)
+- [Example prototype](https://drive.google.com/file/d/13gZVjJPLWpEiNHWIQCznFKpe_q-qjAH2/view) (will need to request access)
 - [Video](https://drive.google.com/file/d/1png7KVnEMb_90VNRcNy2EfOxmVsENtLc/view?usp=sharing) outlining what we're looking for, for PQR Design (will need to request access)
 
 If you are still need help after looking through the resources above, please reach out in the Discord channel.
