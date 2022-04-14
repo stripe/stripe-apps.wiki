@@ -1,7 +1,5 @@
 
 
-[**→Sign up for a product Quality Review here.**](https://docs.google.com/forms/d/e/1FAIpQLSeupZ6MsaiBi80GJRZYwm5IVpkxXU5gBM-omDRarPg5rkVbpg/viewform)
-
 
 ### What is product quality review?
 
