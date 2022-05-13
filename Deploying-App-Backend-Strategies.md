@@ -1,4 +1,4 @@
-# Deploying Stripe App backends
+## Deploying Stripe App backends
 
 Stripe App frontends do not need to be deployed by you, as they run on Stripe's
 infrastructure. You just need to publish your app to the marketplace and users
