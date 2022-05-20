@@ -1,10 +1,11 @@
-# I’m developing a Stripe App and I need some support.  Where can I go?
+# Getting Started
+I’m developing a Stripe App and I need some support.  Where can I go?
 Many developer questions can be answered in our [Stripe Apps docs](https://stripe.com/docs/stripe-apps) or our Github [wiki](https://github.com/stripe/stripe-apps/wiki).  Be sure to review both the open and closed [Github issues](https://github.com/stripe/stripe-apps/issues) to see if other developers have had the same question.  We also staff a [Discord channel](https://discord.com/channels/841573134531821608/974592073229549638) to provide quick resolutions to specific integration issues.
 
 
 # FAQs
 What technologies are used in Stripe Apps?
-    - Stripe Apps leverage React and Typescript.  While many features of React are supported (e.g. hooks, state, etc.) not all React features are available.  You can read about this in greater detail [here](https://github.com/stripe/stripe-apps/wiki/Getting-Started-with-Stripe-App-Development#stripe-apps-are-and-are-not-react-apps)
+ - Stripe Apps leverage React and Typescript.  While many features of React are supported (e.g. hooks, state, etc.) not all React features are available.  You can read about this in greater detail [here](https://github.com/stripe/stripe-apps/wiki/Getting-Started-with-Stripe-App-Development#stripe-apps-are-and-are-not-react-apps)
 - What are the technical limitations of Stripe Apps UI?
     - Stripe Apps do not allow access to the Document Object Model (DOM) and do not support native HTML tags.  Instead developers need to use the [UI Components](https://stripe.com/docs/stripe-apps/ui-toolkit/components) provided by Stripe.
 - Can Stripe Apps be monetized?
