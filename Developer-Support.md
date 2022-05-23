@@ -94,7 +94,8 @@ DOM events. The UI toolkit has a limited number of "onX" callbacks available for
 interactive elements and they are invoked with different or partial information
 compared to a native event.
 
-**Can Stripe Apps be monetized?**\
+### Can Stripe Apps be monetized?
+
 Monetization (charging fees for installation/use) is not currently supported but this feature is on the development roadmap.
 
 **I have an existing Connect Extension application.  Do I need to migrate to Stripe Apps?** \ 
